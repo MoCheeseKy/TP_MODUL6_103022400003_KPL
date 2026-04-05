@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "E:\\Tugas\\Tugas Pendahuluan KPL\\TP_MODUL6_103022400003\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5D32A486-0D77-1341-84DE-44AD202320C7}|TP_MODUL6_103022400003\\TP_MODUL6_103022400003.csproj|e:\\tugas\\tugas pendahuluan kpl\\tp_modul6_103022400003\\tp_modul6_103022400003\\sayamusictrack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5D32A486-0D77-1341-84DE-44AD202320C7}|TP_MODUL6_103022400003\\TP_MODUL6_103022400003.csproj|solutionrelative:tp_modul6_103022400003\\sayamusictrack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{5D32A486-0D77-1341-84DE-44AD202320C7}|TP_MODUL6_103022400003\\TP_MODUL6_103022400003.csproj|e:\\tugas\\tugas pendahuluan kpl\\tp_modul6_103022400003\\tp_modul6_103022400003\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5D32A486-0D77-1341-84DE-44AD202320C7}|TP_MODUL6_103022400003\\TP_MODUL6_103022400003.csproj|solutionrelative:tp_modul6_103022400003\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D32A486-0D77-1341-84DE-44AD202320C7}|TP_MODUL6_103022400003\\TP_MODUL6_103022400003.csproj|e:\\tugas\\tugas pendahuluan kpl\\tp_modul6_103022400003\\tp_modul6_103022400003\\sayamusictrack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D32A486-0D77-1341-84DE-44AD202320C7}|TP_MODUL6_103022400003\\TP_MODUL6_103022400003.csproj|solutionrelative:tp_modul6_103022400003\\sayamusictrack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,30 +18,30 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "SayaMusicTrack.cs",
               "DocumentMoniker": "E:\\Tugas\\Tugas Pendahuluan KPL\\TP_MODUL6_103022400003\\TP_MODUL6_103022400003\\SayaMusicTrack.cs",
               "RelativeDocumentMoniker": "TP_MODUL6_103022400003\\SayaMusicTrack.cs",
               "ToolTip": "E:\\Tugas\\Tugas Pendahuluan KPL\\TP_MODUL6_103022400003\\TP_MODUL6_103022400003\\SayaMusicTrack.cs",
               "RelativeToolTip": "TP_MODUL6_103022400003\\SayaMusicTrack.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-05T18:20:00.646Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "E:\\Tugas\\Tugas Pendahuluan KPL\\TP_MODUL6_103022400003\\TP_MODUL6_103022400003\\Program.cs",
               "RelativeDocumentMoniker": "TP_MODUL6_103022400003\\Program.cs",
               "ToolTip": "E:\\Tugas\\Tugas Pendahuluan KPL\\TP_MODUL6_103022400003\\TP_MODUL6_103022400003\\Program.cs",
               "RelativeToolTip": "TP_MODUL6_103022400003\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-05T18:15:33.986Z",
               "EditorCaption": ""
